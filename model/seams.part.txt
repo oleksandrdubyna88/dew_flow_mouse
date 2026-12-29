@@ -18,11 +18,11 @@ part "Линии кнопок" {
     ring_4 = rect(12 mm, 11.5 mm, center: [-11.1 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [-11.1 mm, -22.45 mm], corner: 1.4 mm)
     ring_5 = rect(12 mm, 11.5 mm, center: [4.3 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [4.3 mm, -22.45 mm], corner: 1.4 mm)
     ring_6 = rect(12 mm, 11.5 mm, center: [17.5 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [17.5 mm, -22.45 mm], corner: 1.4 mm)
-    ring_1 = rect(16.5 mm, 7.4 mm, center: [-14.5 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [-14.5 mm, -9.4 mm], corner: 1.4 mm)
-    ring_2 = rect(16.5 mm, 7.4 mm, center: [11.5 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [11.5 mm, -9.4 mm], corner: 1.4 mm)
+    ring_1 = rect(16.5 mm, 7.4 mm, center: [-16.4 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [-16.4 mm, -9.4 mm], corner: 1.4 mm)
+    ring_2 = rect(16.5 mm, 7.4 mm, center: [9.6 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [9.6 mm, -9.4 mm], corner: 1.4 mm)
     // Grooves round the two front buttons, along the nose edge.
-    ring_7 = round(path([-22.389 mm, -58.526 mm], line([-6.213 mm, -62.253 mm]), line([-4.956 mm, -56.796 mm]), line([-21.132 mm, -53.069 mm])), 1.8 mm) - round(path([-21.43 mm, -57.926 mm], line([-6.813 mm, -61.294 mm]), line([-5.915 mm, -57.396 mm]), line([-20.532 mm, -54.028 mm])), 1.2 mm)
-    ring_8 = round(path([4.732 mm, -61.723 mm], arc([20.574 mm, -55.308 mm], radius: 93 mm, way: ccw), line([18.004 mm, -50.333 mm]), arc([3.116 mm, -56.361 mm], radius: 87.4 mm, way: cw)), 1.8 mm) - round(path([5.283 mm, -60.718 mm], arc([19.479 mm, -54.97 mm], radius: 92.2 mm, way: ccw), line([17.675 mm, -51.4 mm]), arc([4.095 mm, -56.898 mm], radius: 88.2 mm, way: cw)), 1.2 mm)
+    ring_7 = round(path([-28.143 mm, -61.819 mm], line([-11.966 mm, -65.546 mm]), line([-10.058 mm, -57.263 mm]), line([-26.235 mm, -53.536 mm])), 1.8 mm) - round(path([-27.812 mm, -63.948 mm], line([-13.195 mm, -67.315 mm]), line([-11.018 mm, -57.863 mm]), line([-25.635 mm, -54.496 mm])), 1.2 mm)
+    ring_8 = round(path([6.435 mm, -65.909 mm], arc([22.702 mm, -59.274 mm], radius: 97.5 mm, way: ccw), line([18.796 mm, -51.725 mm]), arc([3.947 mm, -57.781 mm], radius: 89 mm, way: cw)), 1.8 mm) - round(path([7.847 mm, -67.564 mm], arc([22.851 mm, -61.444 mm], radius: 99.5 mm, way: ccw), line([18.469 mm, -52.791 mm]), arc([4.927 mm, -58.314 mm], radius: 89.8 mm, way: cw)), 1.2 mm)
     outline = front + rear + across + ring_1 + ring_2 + ring_3 + ring_4 + ring_5 + ring_6 + ring_7 + ring_8
   }
   walls = extrude(plan, 60 mm)

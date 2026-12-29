@@ -1,0 +1,21 @@
+partdown 3
+part "Контур сенсора" {
+  material "ABS"
+  color "#26272a"
+  made by injection_mold
+
+  param mark_x = -1.3 mm in -15..10 mm "Метка сенсора поперёк"
+  param mark_y = 3.4 mm in -40..40 mm "Метка сенсора вдоль"
+  param board = 32 mm in 20..40 mm "Диаметр платы сенсора"
+  param line = 0.8 mm in 0.4..1.2 mm "Ширина и глубина линии"
+  // why: the person marked the place; the full-size microswitches need the room further forward. This is only its outline as seen from below, with no opening yet.
+  // The cross is the lens's round opening. The lens is 21.5 x 19 mm as the person measured it. Read off their photo: the board's middle lies 0.5 mm in front of the opening, and the lens's middle 1 mm further forward.
+  let board_y = mark_y - 0.5 mm
+  let lens_y = board_y - 1 mm
+  sketch plan on xy {
+    rim = circle(r: board / 2, center: [mark_x, board_y]) - circle(r: board / 2 - line, center: [mark_x, board_y])
+    lens = rect(19 mm, 21.5 mm, center: [mark_x, lens_y], corner: 5.5 mm) - rect(19 mm - 2 * line, 21.5 mm - 2 * line, center: [mark_x, lens_y], corner: 5.5 mm - line)
+    cross = rect(5 mm, line, center: [mark_x, mark_y]) + rect(line, 5 mm, center: [mark_x, mark_y])
+  }
+  lines = extrude(plan, line)
+}

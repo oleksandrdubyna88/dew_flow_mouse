@@ -11,8 +11,8 @@ part "Выпуклые кнопки 1 и 2" {
   low = cut(below: xy(42 mm))
   // The two button outlines, inside their grooves.
   sketch plan on xy(70 mm) {
-    left_button = rect(14.9 mm, 5.8 mm, center: [-14.5 mm, -9.4 mm], corner: 1.4 mm)
-    right_button = rect(14.9 mm, 5.8 mm, center: [11.5 mm, -9.4 mm], corner: 1.4 mm)
+    left_button = rect(14.9 mm, 5.8 mm, center: [-16.4 mm, -9.4 mm], corner: 1.4 mm)
+    right_button = rect(14.9 mm, 5.8 mm, center: [9.6 mm, -9.4 mm], corner: 1.4 mm)
   }
   walls = cut(plan, outside: true)
   // Soft upper edges for the fingertip.
