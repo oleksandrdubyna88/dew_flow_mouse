@@ -1,0 +1,9 @@
+partdown 3
+part "Справочно: Core2350B" {
+  material "FR4"
+  bought "Справочно: Core2350B"
+  color "#2d55b0"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("core2350b.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

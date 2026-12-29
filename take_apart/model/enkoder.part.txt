@@ -1,0 +1,9 @@
+partdown 3
+part "Справочно: энкодер на плате" {
+  material "ABS"
+  bought "Справочно: энкодер на плате"
+  color "#b3262a"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("enkoder.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

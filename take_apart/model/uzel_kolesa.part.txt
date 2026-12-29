@@ -1,0 +1,9 @@
+partdown 3
+part "Узел колеса" {
+  material "PETG"
+  made by print
+  color "#4aa56b"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("uzel_kolesa.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

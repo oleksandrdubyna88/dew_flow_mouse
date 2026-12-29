@@ -1,0 +1,9 @@
+partdown 3
+part "Справочно: покупное колесо" {
+  material "Aluminum 6061"
+  bought "Справочно: покупное колесо"
+  color "#3f4146"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("koleso.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

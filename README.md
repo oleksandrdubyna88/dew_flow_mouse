@@ -27,6 +27,7 @@ The outline on the underside marks where a PMW3389 sensor module should go. The 
 - `print/myshka-naklon-10.stl`: blue version, same format.
 - `model/`: the editable design of the grey version (3D Builds project, `*.part.txt` and `main.asm.txt`).
 - `images/`: renders.
+- [`take_apart/`](take_apart/README.md): the blue version split into separate parts, with hooks on every button.
 
 ## Printing
 
@@ -34,4 +35,4 @@ Fits a Prusa CORE One+ bed (250 × 220 mm). Trial slices without supports, on a 
 
 ## Status
 
-Early prototype. This version has not been test printed, and strength, thin walls and wheel clearance have not been checked. The buttons are shapes only and do not move. Have someone who knows 3D printing look at the model before relying on it.
+Early prototype. This version has not been test printed, and strength, thin walls and wheel clearance have not been checked. In these one-piece versions the buttons are shapes only and do not move. Have someone who knows 3D printing look at the model before relying on it.

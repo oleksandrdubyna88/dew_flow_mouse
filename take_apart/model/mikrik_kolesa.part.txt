@@ -1,0 +1,9 @@
+partdown 3
+part "Справочно: микрик колеса" {
+  material "ABS"
+  bought "Справочно: микрик колеса"
+  color "#efece4"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("mikrik_kolesa.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

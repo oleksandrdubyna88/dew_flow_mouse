@@ -1,0 +1,9 @@
+partdown 3
+part "Кнопка на левом краю" {
+  material "PETG"
+  made by print
+  color "#eeb347"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("kraevaya_l.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
