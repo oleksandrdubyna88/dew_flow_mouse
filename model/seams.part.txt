@@ -7,16 +7,17 @@ part "Линии кнопок" {
   param line_w = 1 mm in 0.6..2 mm "Ширина линий"
   param ring_w = 0.8 mm in 0.4..1.2 mm "Ширина канавки вокруг кнопок"
   use floor = part("top_skin.part", inset: deep)
+  // why: the person asked for both main buttons to be equally wide, so the split and the wheel sit midway between the cap's edges.
   // From the nose to the wheel, from the wheel to the cross line, and the cross line.
   sketch plan on xy(16 mm) {
-    front = rect(line_w, 21 mm, center: [-1.5 mm, -58.5 mm])
-    rear = rect(line_w, 12.4 mm, center: [-1.5 mm, -21.2 mm])
+    front = rect(line_w, 20.2 mm, center: [-3.4 mm, -58.9 mm])
+    rear = rect(line_w, 13.2 mm, center: [-3.4 mm, -21.6 mm])
     across = rect(90 mm, line_w, center: [-3 mm, -15 mm])
     // A groove round each of six small buttons.
-    ring_3 = rect(11 mm, 10.5 mm, center: [-21.3 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [-21.3 mm, -22.15 mm], corner: 1.4 mm)
-    ring_4 = rect(11 mm, 10.5 mm, center: [-8.9 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [-8.9 mm, -22.15 mm], corner: 1.4 mm)
-    ring_5 = rect(11 mm, 10.5 mm, center: [5.9 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [5.9 mm, -22.15 mm], corner: 1.4 mm)
-    ring_6 = rect(11 mm, 10.5 mm, center: [18.3 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [18.3 mm, -22.15 mm], corner: 1.4 mm)
+    ring_3 = rect(12 mm, 11.5 mm, center: [-24.3 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [-24.3 mm, -22.45 mm], corner: 1.4 mm)
+    ring_4 = rect(12 mm, 11.5 mm, center: [-11.1 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [-11.1 mm, -22.45 mm], corner: 1.4 mm)
+    ring_5 = rect(12 mm, 11.5 mm, center: [4.3 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [4.3 mm, -22.45 mm], corner: 1.4 mm)
+    ring_6 = rect(12 mm, 11.5 mm, center: [17.5 mm, -22.45 mm], corner: 2.2 mm) - rect(12 mm - 2 * ring_w, 11.5 mm - 2 * ring_w, center: [17.5 mm, -22.45 mm], corner: 1.4 mm)
     ring_1 = rect(16.5 mm, 7.4 mm, center: [-14.5 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [-14.5 mm, -9.4 mm], corner: 1.4 mm)
     ring_2 = rect(16.5 mm, 7.4 mm, center: [11.5 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [11.5 mm, -9.4 mm], corner: 1.4 mm)
     // Grooves round the two front buttons, along the nose edge.

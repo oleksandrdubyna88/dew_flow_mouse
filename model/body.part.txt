@@ -140,7 +140,7 @@ part "Нижняя форма" {
   let rim_lean = formula(v, is: 3.690 mm - 0.04828 * max(0 mm, v + 65 mm) - 0.00115 * max(0 mm, v + 55 mm) + 0.02414 * max(0 mm, v + 35 mm) + 0.02529 * max(0 mm, v + 25 mm) - 0.03017 * max(0 mm, v + 15 mm) + 0.03879 * max(0 mm, v + 7 mm) - 0.00862 * max(0 mm, v - 5 mm) + 0.01254 * max(0 mm, v - 20 mm) + 0.28401 * max(0 mm, v - 31 mm) - 0.04943 * max(0 mm, v - 36 mm) - 0.37069 * max(0 mm, v - 40 mm) - 0.30747 * max(0 mm, v - 44 mm) + 0.25534 * max(0 mm, v - 48 mm) + 0.05271 * max(0 mm, v - 55 mm))
   let rim = formula(u, v, is: rim_mid(v) + rim_lean(v) * min(1, max(-1, u / 27.6 mm)))
   // Room for the scroll wheel below the cap.
-  sketch well_plan on yz(-1.5 mm) { well = circle(r: 14.3 mm, center: [-36.8 mm, 30.87 mm]) }
+  sketch well_plan on yz(-3.4 mm) { well = circle(r: 14.3 mm, center: [-37.6 mm, 30.24 mm]) }
   wheel_well = cut(well_plan, depth: 8.8 mm, both: true)
   // The button on the rim of the thumb pad and the two under the seam, each in its groove.
   button_seat = cut(import: "thumb_groove.part")

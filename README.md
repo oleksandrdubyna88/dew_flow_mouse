@@ -2,7 +2,7 @@
 
 Outer form of a right-handed computer mouse with 16 buttons, a wheel, finger shelves and a heel rest. There are no electronics or internals yet: this is a dummy for checking how the hand sits.
 
-![Three-quarter view](images/view.png)
+![View from the front](images/view.png)
 ![Top view](images/top.png)
 
 ## Size
@@ -22,7 +22,7 @@ Outer form of a right-handed computer mouse with 16 buttons, a wheel, finger she
 
 ## Printing
 
-Fits a Prusa CORE One+ bed (250 × 220 mm). A trial slice without supports, on a generic profile, gave about 137 g and 11 h 36 min.
+Fits a Prusa CORE One+ bed (250 × 220 mm). A trial slice without supports, on a generic profile, gave about 137 g and 11 h 35 min.
 
 ## Status
 
