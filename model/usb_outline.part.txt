@@ -1,0 +1,17 @@
+partdown 3
+part "Контур под USB" {
+  material "ABS"
+  color "#26272a"
+  made by injection_mold
+
+  param usb_w = 13 mm in 9..16 mm "Ширина контура под USB"
+  param usb_h = 4.5 mm in 3..8 mm "Высота контура под USB"
+  param usb_z = 4 mm in 3..8 mm "Высота контура над столом"
+  param line = 0.8 mm in 0.4..1.2 mm "Ширина и глубина линии"
+  // why: the person asked for just the outline of a USB plug on the nose, with no opening yet.
+  sketch plan on xz(58 mm) { ring = rect(usb_w, usb_h, center: [-1.5 mm, usb_z + usb_h / 2], corner: 1.8 mm) - rect(usb_w - 2 * line, usb_h - 2 * line, center: [-1.5 mm, usb_z + usb_h / 2], corner: 1 mm) }
+  walls = extrude(plan, 10 mm)
+  // Only the outermost layer stays, so the line has one depth round the curved nose.
+  sketch nose_in on xy(70 mm) { inner = offset(path([90 mm, 90 mm], line([-90 mm, 90 mm]), line([-90 mm, -45 mm]), line([-4.5 mm, -64.7 mm]), arc([1.5 mm, -64.7 mm], radius: 10 mm, way: ccw), arc([26 mm, -54.6 mm], radius: 95 mm, way: ccw), line([90 mm, -24.4 mm])), 0 mm - line) }
+  inside_nose = cut(nose_in)
+}

@@ -1,0 +1,24 @@
+partdown 3
+part "Сердцевина" {
+  material "ABS"
+  color "#1b1c1e"
+  made by injection_mold
+
+  // The same hump as the cap.
+  hump = import("env.part")
+  // Height of the cap's lower edge at each place.
+  let rim_mid = formula(v, is: 17.250 mm + 0.35000 * max(0 mm, v + 65 mm) + 0.05000 * max(0 mm, v + 55 mm) - 0.02500 * max(0 mm, v + 35 mm) - 0.02500 * max(0 mm, v + 25 mm) - 0.13125 * max(0 mm, v + 15 mm) - 0.14375 * max(0 mm, v + 7 mm) - 0.07500 * max(0 mm, v - 5 mm) - 0.10455 * max(0 mm, v - 20 mm) - 0.89545 * max(0 mm, v - 31 mm) - 1.25000 * max(0 mm, v - 36 mm) - 0.37500 * max(0 mm, v - 40 mm) + 1.93750 * max(0 mm, v - 44 mm) + 0.86607 * max(0 mm, v - 48 mm) - 0.00357 * max(0 mm, v - 55 mm))
+  let rim_lean = formula(v, is: 3.690 mm - 0.04828 * max(0 mm, v + 65 mm) - 0.00115 * max(0 mm, v + 55 mm) + 0.02414 * max(0 mm, v + 35 mm) + 0.02529 * max(0 mm, v + 25 mm) - 0.03017 * max(0 mm, v + 15 mm) + 0.03879 * max(0 mm, v + 7 mm) - 0.00862 * max(0 mm, v - 5 mm) + 0.01254 * max(0 mm, v - 20 mm) + 0.28401 * max(0 mm, v - 31 mm) - 0.04943 * max(0 mm, v - 36 mm) - 0.37069 * max(0 mm, v - 40 mm) - 0.30747 * max(0 mm, v - 44 mm) + 0.25534 * max(0 mm, v - 48 mm) + 0.05271 * max(0 mm, v - 55 mm))
+  let rim = formula(u, v, is: rim_mid(v) + rim_lean(v) * min(1, max(-1, u / 27.6 mm)))
+  // Under the cap the wall steps back 1.2 mm on a slope, so nothing hangs in the air when it is printed.
+  let thumb_side = formula(is: min(1, max(0, min(x - 14 mm, y + 17.5 mm, 20 mm - y) / 0.5 mm)))
+  // Above the fingers and behind them the wall stays a little inside the cap, so their seam is one clean line.
+  let clean_side = formula(is: min(1, max(0, min(max(min(x - 8 mm, y + 26 mm), -8 mm - x), 44 mm - y) / 3 mm)))
+  slope = cut(where: [max(max(min(1.2 mm, max(0 mm, 0.8 * (rim(x, y) - 0.6 mm - z))), 1.2 mm * thumb_side(), 0.45 mm * clean_side()) - inside, z - rim(x, y) + 0.8 mm * max(0, 1 - abs(y - 42 mm) / 6 mm)) > 0 mm], detail: 0.45 mm)
+  // A straight nose wall, left 1 mm long here; the body trims it flush with the cap's edge.
+  sketch nose_plan on xy(70 mm) { outline = path([40 mm, 90 mm], line([-46 mm, 90 mm]), line([-48 mm, -55.68 mm]), line([-4.5 mm, -65.7 mm]), arc([1.5 mm, -65.7 mm], radius: 10 mm, way: ccw), arc([26 mm, -55.6 mm], radius: 95 mm, way: ccw), line([40 mm, -49 mm])) }
+  nose = cut(nose_plan, outside: true)
+  // One flat face from nose to tail, all of it on the desk.
+  flat = cut(below: xy)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

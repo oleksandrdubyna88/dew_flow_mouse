@@ -1,0 +1,446 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "4.160",
+ "physics": 8,
+ "result": "simulated",
+ "place": "desk",
+ "design": {
+  "at": [
+   0,
+   0,
+   "2 mm"
+  ],
+  "turn": [
+   0,
+   0,
+   "180 deg"
+  ]
+ },
+ "props": {
+  "pad": {
+   "fixed": true,
+   "at": [
+    "10 mm",
+    "30 mm",
+    "1 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "330 mm",
+      "260 mm",
+      "2 mm"
+     ],
+     "round": "1 mm",
+     "color": "#d8cbb4",
+     "material": "fabric"
+    }
+   ]
+  },
+  "screen": {
+   "fixed": true,
+   "at": [
+    0,
+    "312 mm",
+    0
+   ],
+   "shapes": [
+    {
+     "box": [
+      "470 mm",
+      "18 mm",
+      "280 mm"
+     ],
+     "round": "6 mm",
+     "at": [
+      0,
+      0,
+      "215 mm"
+     ],
+     "color": "#d9d6cf"
+    },
+    {
+     "box": [
+      "452 mm",
+      "3 mm",
+      "262 mm"
+     ],
+     "at": [
+      0,
+      "-10 mm",
+      "215 mm"
+     ],
+     "color": "#20364a",
+     "finish": "glow"
+    },
+    {
+     "box": [
+      "50 mm",
+      "16 mm",
+      "90 mm"
+     ],
+     "at": [
+      0,
+      "12 mm",
+      "45 mm"
+     ],
+     "color": "#c9c6bf"
+    },
+    {
+     "box": [
+      "200 mm",
+      "130 mm",
+      "8 mm"
+     ],
+     "round": "3 mm",
+     "at": [
+      0,
+      "20 mm",
+      "4 mm"
+     ],
+     "color": "#c9c6bf"
+    }
+   ]
+  },
+  "t1": {
+   "at": [
+    "-125 mm",
+    "296 mm",
+    "265 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "92 mm",
+      "3 mm",
+      "66 mm"
+     ],
+     "round": "5 mm",
+     "color": "#e07a4f",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "t2": {
+   "at": [
+    "0 mm",
+    "296 mm",
+    "265 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "92 mm",
+      "3 mm",
+      "66 mm"
+     ],
+     "round": "5 mm",
+     "color": "#6fb5a6",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "t3": {
+   "at": [
+    "125 mm",
+    "296 mm",
+    "265 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "92 mm",
+      "3 mm",
+      "66 mm"
+     ],
+     "round": "5 mm",
+     "color": "#f0c566",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "t4": {
+   "at": [
+    "-125 mm",
+    "296 mm",
+    "165 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "92 mm",
+      "3 mm",
+      "66 mm"
+     ],
+     "round": "5 mm",
+     "color": "#8fa9d8",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "t5": {
+   "at": [
+    "0 mm",
+    "296 mm",
+    "165 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "92 mm",
+      "3 mm",
+      "66 mm"
+     ],
+     "round": "5 mm",
+     "color": "#d98aa0",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "t6": {
+   "at": [
+    "125 mm",
+    "296 mm",
+    "165 mm"
+   ],
+   "shapes": [
+    {
+     "box": [
+      "92 mm",
+      "3 mm",
+      "66 mm"
+     ],
+     "round": "5 mm",
+     "color": "#a5c36f",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "arrow": {
+   "at": [
+    "-20 mm",
+    "288 mm",
+    "125 mm"
+   ],
+   "shapes": [
+    {
+     "prism": [
+      [
+       0,
+       0
+      ],
+      [
+       "0 mm",
+       "-26 mm"
+      ],
+      [
+       "6 mm",
+       "-20 mm"
+      ],
+      [
+       "18 mm",
+       "-19 mm"
+      ]
+     ],
+     "width": "2 mm",
+     "color": "#ffffff",
+     "finish": "glow",
+     "ghost": true
+    }
+   ]
+  },
+  "kb": {
+   "model": "keyboard",
+   "at": [
+    "-330 mm",
+    "60 mm",
+    0
+   ]
+  },
+  "mug": {
+   "model": "mug",
+   "at": [
+    "235 mm",
+    "150 mm",
+    0
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   "-32 deg",
+   "12 deg"
+  ],
+  "at": [
+   "5 mm",
+   "70 mm",
+   "85 mm"
+  ],
+  "span": "470 mm"
+ },
+ "scenes": [
+  {
+   "title": "Навести курсор",
+   "duration": "7 s",
+   "expect": [
+    "design on pad",
+    "design stays upright"
+   ],
+   "inputs": [
+    "cap.ysize <= 145 mm",
+    "all.xsize <= 115 mm",
+    "all.zmax <= 65 mm"
+   ],
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "1.6 s",
+     "carry": "design",
+     "to": [
+      "62 mm",
+      "42 mm",
+      "2.3 mm"
+     ],
+     "turn": [
+      0,
+      0,
+      "172 deg"
+     ],
+     "lift": 0,
+     "hand": false,
+     "button": "Навести на карточку"
+    },
+    {
+     "t": "0.6 s",
+     "for": "1.6 s",
+     "change": "arrow",
+     "shift": [
+      "145 mm",
+      0,
+      "150 mm"
+     ]
+    },
+    {
+     "t": "2.2 s",
+     "for": "0.4 s",
+     "change": "t3",
+     "scale": [
+      1.25,
+      1,
+      1.25
+     ],
+     "glow": 1
+    },
+    {
+     "t": "4 s",
+     "for": "1.6 s",
+     "carry": "design",
+     "to": [
+      0,
+      0,
+      "2.3 mm"
+     ],
+     "turn": [
+      0,
+      0,
+      "180 deg"
+     ],
+     "lift": 0,
+     "hand": false,
+     "button": "Вернуть назад"
+    },
+    {
+     "t": "4 s",
+     "for": "1.6 s",
+     "change": "arrow",
+     "shift": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": "4 s",
+     "for": "0.4 s",
+     "change": "t3",
+     "scale": [
+      1,
+      1,
+      1
+     ],
+     "glow": 0
+    }
+   ]
+  },
+  {
+   "title": "Рассмотреть форму",
+   "duration": "8 s",
+   "expect": [
+    "design on pad",
+    "design stays upright"
+   ],
+   "inputs": [
+    "cap.ysize <= 145 mm",
+    "all.xsize <= 115 mm",
+    "all.zmax <= 65 mm"
+   ],
+   "camera": {
+    "from": [
+     "-40 deg",
+     "14 deg"
+    ],
+    "at": [
+     0,
+     "10 mm",
+     "60 mm"
+    ],
+    "span": "300 mm"
+   },
+   "steps": [
+    {
+     "t": "0.6 s",
+     "for": "1.4 s",
+     "carry": "design",
+     "to": [
+      0,
+      "10 mm",
+      "75 mm"
+     ],
+     "turn": [
+      0,
+      "35 deg",
+      "200 deg"
+     ],
+     "lift": 0,
+     "hand": false,
+     "hold": "1.6 s",
+     "button": "Поднять и наклонить"
+    },
+    {
+     "t": "4 s",
+     "for": "1.5 s",
+     "carry": "design",
+     "to": [
+      0,
+      0,
+      "3 mm"
+     ],
+     "turn": [
+      0,
+      0,
+      "180 deg"
+     ],
+     "lift": 0,
+     "hand": false
+    }
+   ]
+  }
+ ]
+}

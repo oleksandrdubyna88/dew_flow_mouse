@@ -1,0 +1,17 @@
+partdown 3
+part "Колёсико" {
+  material "6061-T6"
+  color "#b9bcc2"
+  made by machine
+  or made by print, material "PLA"
+
+  param wheel_d = 27 mm in 24..28 mm "Диаметр"
+  param wheel_w = 7 mm in 5..8 mm "Ширина"
+  // The smooth hub, a little wider than the ribs, softens both edges.
+  sketch hub_plan on yz { disc = circle(d: wheel_d - 1.4 mm) }
+  hub = extrude(hub_plan, wheel_w, both: true)
+  // Ribs across the tread for the fingertip.
+  sketch tread_plan on yz { outline = circle(d: wheel_d) - spin(circle(d: 1.2 mm, center: [wheel_d / 2, 0]), count: 36) }
+  tread = extrude(tread_plan, wheel_w - 1.4 mm, both: true)
+  frame axle = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

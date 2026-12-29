@@ -1,0 +1,20 @@
+partdown 3
+part "Выпуклые кнопки 1 и 2" {
+  material "ABS"
+  color "#26272a"
+  made by injection_mold
+
+  param rise = 1 mm in 0..2 mm "Высота кнопок 1 и 2 над корпусом"
+  use skin = part("top_skin.part", inset: 0 mm - rise)
+  // The hump's own surface, raised evenly, so the buttons follow its curve.
+  hump = import(skin)
+  low = cut(below: xy(42 mm))
+  // The two button outlines, inside their grooves.
+  sketch plan on xy(70 mm) {
+    left_button = rect(14.9 mm, 5.8 mm, center: [-14.5 mm, -9.4 mm], corner: 1.4 mm)
+    right_button = rect(14.9 mm, 5.8 mm, center: [11.5 mm, -9.4 mm], corner: 1.4 mm)
+  }
+  walls = cut(plan, outside: true)
+  // Soft upper edges for the fingertip.
+  soft = fillet(edges(hump, walls), 0.7 mm)
+}

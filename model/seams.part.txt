@@ -1,0 +1,30 @@
+partdown 3
+part "Линии кнопок" {
+  material "ABS"
+  made by injection_mold
+
+  param deep = 0.8 mm in 0.4..1.6 mm "Глубина линий"
+  param line_w = 1 mm in 0.6..2 mm "Ширина линий"
+  param ring_w = 0.8 mm in 0.4..1.2 mm "Ширина канавки вокруг кнопок"
+  use floor = part("top_skin.part", inset: deep)
+  // From the nose to the wheel, from the wheel to the cross line, and the cross line.
+  sketch plan on xy(16 mm) {
+    front = rect(line_w, 21 mm, center: [-1.5 mm, -58.5 mm])
+    rear = rect(line_w, 12.4 mm, center: [-1.5 mm, -21.2 mm])
+    across = rect(90 mm, line_w, center: [-3 mm, -15 mm])
+    // A groove round each of six small buttons.
+    ring_3 = rect(11 mm, 10.5 mm, center: [-21.3 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [-21.3 mm, -22.15 mm], corner: 1.4 mm)
+    ring_4 = rect(11 mm, 10.5 mm, center: [-8.9 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [-8.9 mm, -22.15 mm], corner: 1.4 mm)
+    ring_5 = rect(11 mm, 10.5 mm, center: [5.9 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [5.9 mm, -22.15 mm], corner: 1.4 mm)
+    ring_6 = rect(11 mm, 10.5 mm, center: [18.3 mm, -22.15 mm], corner: 2.2 mm) - rect(11 mm - 2 * ring_w, 10.5 mm - 2 * ring_w, center: [18.3 mm, -22.15 mm], corner: 1.4 mm)
+    ring_1 = rect(16.5 mm, 7.4 mm, center: [-14.5 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [-14.5 mm, -9.4 mm], corner: 1.4 mm)
+    ring_2 = rect(16.5 mm, 7.4 mm, center: [11.5 mm, -9.4 mm], corner: 2.2 mm) - rect(16.5 mm - 2 * ring_w, 7.4 mm - 2 * ring_w, center: [11.5 mm, -9.4 mm], corner: 1.4 mm)
+    // Grooves round the two front buttons, along the nose edge.
+    ring_7 = round(path([-22.389 mm, -58.526 mm], line([-6.213 mm, -62.253 mm]), line([-4.956 mm, -56.796 mm]), line([-21.132 mm, -53.069 mm])), 1.8 mm) - round(path([-21.43 mm, -57.926 mm], line([-6.813 mm, -61.294 mm]), line([-5.915 mm, -57.396 mm]), line([-20.532 mm, -54.028 mm])), 1.2 mm)
+    ring_8 = round(path([4.732 mm, -61.723 mm], arc([20.574 mm, -55.308 mm], radius: 93 mm, way: ccw), line([18.004 mm, -50.333 mm]), arc([3.116 mm, -56.361 mm], radius: 87.4 mm, way: cw)), 1.8 mm) - round(path([5.283 mm, -60.718 mm], arc([19.479 mm, -54.97 mm], radius: 92.2 mm, way: ccw), line([17.675 mm, -51.4 mm]), arc([4.095 mm, -56.898 mm], radius: 88.2 mm, way: cw)), 1.2 mm)
+    outline = front + rear + across + ring_1 + ring_2 + ring_3 + ring_4 + ring_5 + ring_6 + ring_7 + ring_8
+  }
+  walls = extrude(plan, 60 mm)
+  // Only the outermost layer stays, so the lines have one depth everywhere.
+  inner = cut(import: floor)
+}

@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-27T20:09:12Z"
+ },
+ "title": "Компьютерная мышка",
+ "units": "metric",
+ "couldInjure": false,
+ "hideNote": true,
+ "risks": [],
+ "suggest": [
+  {
+   "title": "Try it",
+   "about": "Мышь ведёт курсор к карточке"
+  },
+  {
+   "title": "Check grip",
+   "about": "Подходит ли форма размеру ладони"
+  },
+  {
+   "title": "Build it",
+   "about": "Как напечатать макет формы"
+  }
+ ]
+}

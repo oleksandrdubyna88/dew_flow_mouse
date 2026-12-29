@@ -1,0 +1,8 @@
+partdown 3
+assembly "Верхняя форма мышки" {
+  use cap = part("cap.part")
+  use body = part("body.part")
+  use wheel = part("wheel.part")
+  joint hold_body = fixed(cap.origin, body.origin, same_way: true)
+  joint scroll = revolute(cap.wheel_axle, wheel.axle, limit: -180..180 deg, same_way: true)
+}
