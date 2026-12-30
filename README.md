@@ -5,7 +5,7 @@ Outer form of a right-handed computer mouse with 18 buttons, a wheel, finger she
 **Blue** is the current version: the top is rolled by 10° and the shape was adjusted after holding a print. **Grey** is the older version without the roll. It is kept for reference and no longer changes.
 
 ![Thumb side, blue version](images/view.png)
-![Front, blue version](images/front.png)
+![Ring and little finger side, blue version](images/ring_side.png)
 ![From above, blue version](images/top.png)
 
 ## Size
@@ -28,7 +28,9 @@ The outline on the underside marks where a PMW3389 sensor module should go. The 
 - The palm base has a new outline: up to 12.8 mm wider at the thumb side, up to 5.2 mm narrower at the little finger side.
 - The thumb hollow starts right at the groove of the edge button and goes 1 mm deeper into the side wall.
 - The three buttons above the thumb are all 16 × 6.45 mm. The thumb edge button is 1 mm wider.
-- The ring finger shelf has a hollow.
+- The ring finger shelf has a hollow, one continuous curve up to the seam.
+- The bulge above the little finger is 1 mm higher and 1 mm further out.
+- Two thin hidden slits at the rear end of the seam are closed.
 
 ## Files
 
@@ -40,8 +42,8 @@ The outline on the underside marks where a PMW3389 sensor module should go. The 
 
 ## Printing
 
-Fits a Prusa CORE One+ bed (250 × 220 mm). Trial slices without supports, on a generic profile, gave about 138 g and 11 h 54 min for blue, 136 g and 11 h 40 min for grey. The slicer warned about long bridging extrusions on earlier versions; the cause has not been found.
+Fits a Prusa CORE One+ bed (250 × 220 mm). Trial slices without supports, on a generic profile, gave about 137 g and 11 h 42 min for blue, 136 g and 11 h 40 min for grey. The slicer warned about long bridging extrusions on earlier versions; the cause has not been found.
 
 ## Status
 
-Early prototype. An earlier blue version was printed to check the grip; the current one has not been printed. Known marks: small folds by the seam and at the start of the rear blend, and a slightly jagged edge on the thumb texture. Strength, thin walls and wheel clearance have not been checked. In these one-piece versions the buttons are shapes only and do not move. Have someone who knows 3D printing look at the model before relying on it.
+Early prototype. An earlier blue version was printed to check the grip; the current one has not been printed. Known marks: small folds at the start of the rear blend, and a slightly jagged edge on the thumb texture. Strength, thin walls and wheel clearance have not been checked. In these one-piece versions the buttons are shapes only and do not move. Have someone who knows 3D printing look at the model before relying on it.
