@@ -5,8 +5,8 @@ Outer form of a right-handed computer mouse with 18 buttons, a wheel, finger she
 **Blue** is the current version: the top is rolled by 10° and the shape was adjusted after holding a print. **Grey** is the older version without the roll. It is kept for reference and no longer changes.
 
 ![Thumb side, blue version](images/view.png)
-![Ring and little finger side, blue version](images/ring_side.png)
-![From above, blue version](images/top.png)
+![Nose end of the ring finger hollow, blue version](images/ring_side.png)
+![From above, blue version, just before the last smoothing](images/top.png)
 
 ## Size
 
@@ -30,6 +30,8 @@ The outline on the underside marks where a PMW3389 sensor module should go. The 
 - The three buttons above the thumb are all 16 × 6.45 mm. The thumb edge button is 1 mm wider.
 - The ring finger shelf has a hollow, one continuous curve up to the seam.
 - The bulge above the little finger is 1 mm higher and 1 mm further out.
+- The nose edge of the ring finger hollow is one smooth curve with a 3 mm rounding that fades out towards the seam.
+- Folds under the thumb and above the little finger are smoothed. Two ridges behind the thumb buttons are now one shoulder.
 - Two thin hidden slits at the rear end of the seam are closed.
 
 ## Files
@@ -46,4 +48,4 @@ Fits a Prusa CORE One+ bed (250 × 220 mm). Trial slices without supports, on a 
 
 ## Status
 
-Early prototype. An earlier blue version was printed to check the grip; the current one has not been printed. Known marks: small folds at the start of the rear blend, and a slightly jagged edge on the thumb texture. Strength, thin walls and wheel clearance have not been checked. In these one-piece versions the buttons are shapes only and do not move. Have someone who knows 3D printing look at the model before relying on it.
+Early prototype. An earlier blue version was printed to check the grip; the current one has not been printed. Known marks: a small pit at the lower rear end of the thumb-side seam, a faint line on the rear slope, slight unevenness beside the thumb edge button, small nicks at the rear corner of the little finger side seam, faint scratches on the ring hollow wall near the nose, and a slightly jagged edge on the thumb texture. The long outer edge of the ring finger shelf is still nearly sharp towards the nose. Strength, thin walls and wheel clearance have not been checked. In these one-piece versions the buttons are shapes only and do not move. Have someone who knows 3D printing look at the model before relying on it.
