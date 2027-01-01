@@ -1,0 +1,9 @@
+partdown 3
+part "Справочно: PMW3389 (предварительно)" {
+  material "FR4"
+  bought "Справочно: PMW3389 (предварительно)"
+  color "#2d55b0"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("sensor.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,9 +1,0 @@
-partdown 3
-part "Боковая кнопка 1" {
-  material "PETG"
-  made by print
-  color "#eeb347"
-  // why: the shape is made from the solid mouse by the parts generator.
-  body = import("bokovaya_1.stl", unit: "mm")
-  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-}

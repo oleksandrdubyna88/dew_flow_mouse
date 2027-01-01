@@ -1,6 +1,6 @@
 partdown 3
-part "Ползунок микрика" {
-  material "PETG"
+part "Ползунок колеса" {
+  material "PLA"
   made by print
   color "#e08a3c"
   // why: the shape is made from the solid mouse by the parts generator.

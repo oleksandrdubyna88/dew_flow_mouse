@@ -1,0 +1,9 @@
+partdown 3
+part "Выключатель: большой палец, верхняя" {
+  material "ABS"
+  bought "Kailh GM 8.0"
+  color "#d9cf3f"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("vykl_t1.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

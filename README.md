@@ -40,7 +40,7 @@ The outline on the underside marks where a PMW3389 sensor module should go. The 
 - `print/myshka-naklon-10.stl`: blue version, same format.
 - `model/`: the editable design of the grey version (3D Builds project, `*.part.txt` and `main.asm.txt`).
 - `images/`: renders.
-- [`take_apart/`](take_apart/README.md): the blue version split into separate parts, with hooks on every button. It still has the previous outer form; a rebuild on the new form is in progress.
+- [`take_apart/`](take_apart/README.md): the final blue form split into separate parts, with room for switches and boards and small buttons from TPU. Calculated only, not printed yet.
 
 ## Printing
 

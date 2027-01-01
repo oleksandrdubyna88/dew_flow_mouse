@@ -1,6 +1,6 @@
 partdown 3
-part "Главная кнопка правая" {
-  material "PETG"
+part "Главная кнопка, указательный палец" {
+  material "PLA"
   made by print
   color "#4f86c6"
   // why: the shape is made from the solid mouse by the parts generator.

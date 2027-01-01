@@ -1,0 +1,9 @@
+partdown 3
+part "Колодка: кнопка 3" {
+  material "PLA"
+  made by print
+  color "#5b9a8b"
+  // why: the shape is made from the solid mouse by the parts generator.
+  body = import("kolodka_b3.stl", unit: "mm")
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

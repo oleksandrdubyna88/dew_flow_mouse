@@ -1,6 +1,6 @@
 partdown 3
 part "Дно" {
-  material "PETG"
+  material "PLA"
   made by print
   color "#5d6675"
   // why: the shape is made from the solid mouse by the parts generator.

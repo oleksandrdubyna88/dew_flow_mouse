@@ -1,7 +1,7 @@
 partdown 3
-part "Справочно: покупное колесо" {
+part "Справочно: колесо" {
   material "Aluminum 6061"
-  bought "Справочно: покупное колесо"
+  bought "Справочно: колесо"
   color "#3f4146"
   // why: the shape is made from the solid mouse by the parts generator.
   body = import("koleso.stl", unit: "mm")

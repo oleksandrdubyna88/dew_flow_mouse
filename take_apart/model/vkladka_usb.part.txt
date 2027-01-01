@@ -1,6 +1,6 @@
 partdown 3
-part "Вкладка USB (предварительно)" {
-  material "PETG"
+part "Вкладка USB-C (предварительная)" {
+  material "PLA"
   made by print
   color "#c65b5b"
   // why: the shape is made from the solid mouse by the parts generator.
